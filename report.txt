@@ -1,0 +1,17 @@
+
+Log Analysis Report
+-------------------
+Errors: 1
+Warnings: 1
+Critical: 1
+
+Error Logs:
+2026-03-06 10:05:30 ERROR Database connection failed
+
+
+Warning Logs:
+2026-03-06 10:02:45 WARNING Disk space low
+
+
+Critical Logs:
+2026-03-06 10:12:55 CRITICAL System crash detected
